@@ -1,0 +1,16 @@
+{
+  "name": "devloop",
+  "owner": {
+    "name": "farzask"
+  },
+  "metadata": {
+    "description": "devloop: a graph-driven, ask-don't-assume development loop for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "devloop",
+      "source": "./",
+      "description": "Requirements, design, plan, database, build-and-test per feature with a PR for each, and end-to-end QA."
+    }
+  ]
+}

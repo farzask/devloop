@@ -1,0 +1,22 @@
+{
+  "name": "devloop",
+  "version": "0.1.0",
+  "description": "A graph-driven development loop for Claude Code: requirements interview, UX-first design, planning, database foundation, build-and-test per feature with a GitHub PR for each, and senior-QA end-to-end testing. Asks you instead of assuming.",
+  "author": {
+    "name": "farzask"
+  },
+  "homepage": "https://github.com/farzask/devloop",
+  "repository": "https://github.com/farzask/devloop",
+  "license": "MIT",
+  "keywords": [
+    "workflow",
+    "loop",
+    "requirements",
+    "ux",
+    "planning",
+    "tdd",
+    "qa",
+    "github",
+    "full-stack"
+  ]
+}
